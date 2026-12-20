@@ -162,17 +162,16 @@ The application interface includes:
 - A visual progress bar.
 - A result label displaying the strength classification.
 
-  ##  Application Screenshots
+ ## Application Screenshots
 
 ### Weak Password
-![Weak Password](screenshots/weak-password.png)
+![Weak Password](screenshots/weak-password.jpeg)
 
 ### Medium Password
-![Medium Password](screenshots/medium-password.png)
+![Medium Password](screenshots/medium-password.jpeg)
 
 ### Strong Password
-![Strong Password](screenshots/strong-password.png)
-
+![Strong Password](screenshots/strong-password.jpeg)
 ### Interface Components
 
 | UI Component | Description |
